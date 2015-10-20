@@ -1,0 +1,1 @@
+The WordPress backend is one of the things which makes the system stand out, but, let's be honest, if you're not using a framework or library to create the UI for managing the site's content, you'll be doing the same things over and over again.
