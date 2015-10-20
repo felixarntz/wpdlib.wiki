@@ -6,4 +6,6 @@ You probably found your way here since you were browsing the documentation of on
 * [Post Types Definitely](https://github.com/felixarntz/post-types-definitely)
 * more to come...
 
-This documentation describes everything which is contained within _WPDLib_. Some of the things you will need to use as a developer when leveraging one of the above plugins are shared between all of them - this is the functionality that this library bundles and to which you can find the documentation right here.
+> This documentation describes everything which is contained within _WPDLib_. Some of the things you will need to use as a developer when leveraging one of the above plugins are shared between all of them - this is the functionality that this library bundles and to which you can find the documentation right here. In particular, you're probably here for either the Field Types Reference or the Menu Component Reference.
+> If you want to know more about the concept and general structure / functionality of all the _Definitely_ plugins, the pages Concept or The Abstract ComponentBase might be helpful.
+> The documentation for a specific _Definitely_ plugin (one of the above) can be found on its own wiki.
