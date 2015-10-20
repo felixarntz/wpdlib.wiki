@@ -12,34 +12,34 @@ Let's say there would be a _Definitely_ plugin which contains three components: 
 
 Then the code you would need to write to add something could look like the following:
 ```php
-    function myplugin_add_fb_components( $wpfb ) {
-        $wpfb->add_components( array(
-            'my-custom-foo'        => array(
-                'title'                => 'My Custom Foo',
-                'description'          => 'This is a custom Foo instance.',
-                'bars'                 => array(
-                    'my-custom-bar'        => array(
-                        'title'                => 'My Custom Bar',
-                        'description'          => 'This is a custom Bar instance which is a child of My Custom Foo.',
-                        'size'                 => 50,
-                        'foobars'              => array(
-                            'my-custom-foobar'     => array(
-                                'title'                => 'My Custom Foobar',
-                                'description'          => 'This is a custom Foobar instance which is a child of My Custom Bar.',
-                                'type'                 => 'some-type',
-                            ),
-                            'my-other-foobar'      => array(
-                                'title'                => 'My Other Foobar',
-                                'description'          => 'This is a second custom Foobar instance which is a child of My Custom Bar.',
-                                'type'                 => 'another-type',
-                            ),
+function myplugin_add_fb_components( $wpfb ) {
+    $wpfb->add_components( array(
+        'my-custom-foo'        => array(
+            'title'                => 'My Custom Foo',
+            'description'          => 'This is a custom Foo instance.',
+            'bars'                 => array(
+                'my-custom-bar'        => array(
+                    'title'                => 'My Custom Bar',
+                    'description'          => 'This is a custom Bar instance which is a child of My Custom Foo.',
+                    'size'                 => 50,
+                    'foobars'              => array(
+                        'my-custom-foobar'     => array(
+                            'title'                => 'My Custom Foobar',
+                            'description'          => 'This is a custom Foobar instance which is a child of My Custom Bar.',
+                            'type'                 => 'some-type',
+                        ),
+                        'my-other-foobar'      => array(
+                            'title'                => 'My Other Foobar',
+                            'description'          => 'This is a second custom Foobar instance which is a child of My Custom Bar.',
+                            'type'                 => 'another-type',
                         ),
                     ),
                 ),
             ),
-        ), 'myplugin' );
-    }
-    add_action( 'wpfb', 'myplugin_add_fb_components', 10, 1 );
+        ),
+    ), 'myplugin' );
+}
+add_action( 'wpfb', 'myplugin_add_fb_components', 10, 1 );
 ```
 
 Well, obviously the above plugin does not exist. :( But the above code should show you how all of them generally work. If not, you will also find a more specific documentation for each plugin itself in its own GitHub Wiki. There you will also find detailed information on all the available components for that plugin and which properties they support.
