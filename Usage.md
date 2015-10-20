@@ -11,6 +11,7 @@ For all of the plugins, the steps you need to perform as a developer are the sam
 Let's say there would be a _Definitely_ plugin which contains three components: `Foo`, `Bar` (subtype of `Foo`) and `Foobar` (subtype of `Bar`). Let's imagine each of the components would have the properties 'title', 'description' and 'position', and in addition, `Bar` would have 'size' and `Foobar` would have 'type'. And finally, let's say the initialization action of the plugin would be called `wpfb`.
 
 Then the code you would need to write to add something could look like the following:
+```php
     function myplugin_add_fb_components( $wpfb ) {
         $wpfb->add_components( array(
             'my-custom-foo'        => array(
@@ -39,5 +40,6 @@ Then the code you would need to write to add something could look like the follo
         ), 'myplugin' );
     }
     add_action( 'wpfb', 'myplugin_add_fb_components', 10, 1 );
+```
 
 Well, obviously the above plugin does not exist. :( But the above code should show you how all of them generally work. If not, you will also find a more specific documentation for each plugin itself in its own GitHub Wiki. There you will also find detailed information on all the available components for that plugin and which properties they support.
