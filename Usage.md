@@ -100,4 +100,6 @@ function myplugin_add_fb_components( $wpfb ) {
 add_action( 'wpfb', 'myplugin_add_fb_components', 10, 1 );
 ```
 
+## Which method should I use?
+
 While the advanced method might be easier to read (especially if your array of components is really huge), it is a bit more complex to handle, and it is definitely more code to write. Simply decide what you prefer - both methods are fully compatible with each other.
