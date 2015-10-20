@@ -19,7 +19,7 @@ With the concept of the _Definitely_ plugins, I'm trying to create a group of pl
 All the _Definitely_ plugins follow the same structure. They contain so-called "components" where each component represents an element of the WordPress backend - this can be as different things as an options field, a metabox or even a post type. Basically, everything in these plugins is a component.
 An important behavior of all components is that they can be nested hierarchically. The way that they can be nested is defined automatically: for example, a field can be a sub-component of a section, but not vice-versa.
 
-Each component has its own PHP class of which you can create as many instances as you like. The base class for all these components is an abstract class contained in _WPDLib_ and has the name `WPDLib\Components\Component`.
+Each component has its own PHP class of which you can create as many instances as you like. The base class for all these components is an abstract class contained in _WPDLib_ and has the name `WPDLib\Components\ComponentBase`.
 
 _WPDLib_ also bundles a class `WPDLib\Components\Menu` which is actually a component that can be used in the WordPress backend - it represents a top-level menu item on the left-hand side. This component is bundled in _WPDLib_ since it is used by multiple plugins.
 
