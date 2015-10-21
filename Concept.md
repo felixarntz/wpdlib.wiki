@@ -10,6 +10,8 @@ There already exist some plugins which serve the above issues. For example, ther
 
 They all are well-developed and they use WordPress Core methods when possible. I was inspired by them (and not only them), and even some functionality is pretty close to what these plugins do. The thing is just, they are separate. They do not integrate with each other, they all serve one purpose. And that's generally a good thing to do, but I think a common ground for all the functionality would be really helpful. Please note that I'm not trying to say that the above plugins are bad in any way. They're only the reason for me creating these new plugins, in fact the _Definitely_ plugins probably would not exist (or at least not be as useful) if the above plugins wouldn't be here.
 
+Another advantage of a unified way of handling UI in the WordPress backend is that it allows automating development tasks which involves working with that data since we have all information available in a standardized fashion. This would, for example, make it possible to dynamically generate endpoints for that new awesome [REST API](https://wordpress.org/plugins/rest-api/) that [has just made it into WordPress Core](https://core.trac.wordpress.org/changeset/34928).
+
 ### Why _WPDLib_?
 
 With the concept of the _Definitely_ plugins, I'm trying to create a group of plugins that are based on the same foundation. They all follow the same structural ideas which makes it easy for developers to use them. They all use the same markup for UI elements like fields to ensure that a user's experience within the WordPress admin is seamless. This common foundation, this is exactly what _WPDLib_ is.
