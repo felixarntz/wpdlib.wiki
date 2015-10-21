@@ -1,0 +1,3 @@
+_WPDLib_ is the foundation for all _Definitely_ plugins which allow developers to build their admin interfaces more quickly. Those plugins are:
+* [Options Definitely](https://github.com/felixarntz/options-definitely) ([Wiki](https://github.com/felixarntz/options-definitely/wiki))
+* [Post Types Definitely](https://github.com/felixarntz/post-types-definitely) ([Wiki](https://github.com/felixarntz/post-types-definitely/wiki))
