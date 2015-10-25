@@ -1,4 +1,5 @@
 * **Class:** `WPDLib\Components\Menu`
+* **Slug must be:** unique among all menu instances
 * **Possible parents:** none
 * **Possible children:** `WPOD\Components\Screen`, `WPPTD\Components\PostType`
 
