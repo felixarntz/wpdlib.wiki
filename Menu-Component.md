@@ -1,4 +1,4 @@
-* **Class:** `WPDLib\Components\Menu`
+* **Class:** [`WPDLib\Components\Menu`](https://github.com/felixarntz/wpdlib/blob/master/inc/WPDLib/Components/Menu.php)
 * **Slug must be:** unique among all menu instances
 * **Possible parents:** none
 * **Possible children:** `WPOD\Components\Screen`, `WPPTD\Components\PostType`
