@@ -1,6 +1,6 @@
-**Class:** `WPDLib\Components\Menu`
-**Possible parents:** none
-**Possible children:** `WPOD\Components\Screen`, `WPPTD\Components\PostType`
+* **Class:** `WPDLib\Components\Menu`
+* **Possible parents:** none
+* **Possible children:** `WPOD\Components\Screen`, `WPPTD\Components\PostType`
 
 This component represents a (top-level) menu item in the WordPress backend. It will automatically append all its children to the menu, making them submenu items.
 
