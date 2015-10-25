@@ -29,3 +29,9 @@ This property defines the icon for the menu item. It can either be a image URL, 
 * _(optional)_
 
 A number that specifies the position of the menu item in the admin menu. For a list of positions of the WordPress Core menu items, please check out [this page](https://codex.wordpress.org/Function_Reference/add_menu_page) (you need to scroll down a bit).
+
+## Notes
+
+Every component that can be a child of this component should incorporate two methods:
+* `add_to_menu()` should accept an `$args` array containing the fields `mode` (either 'menu' or 'submenu'), `menu_label`, `menu_icon` and `menu_position`; the function should then call `add_menu_page()` or `add_submenu_page()` (depending on the `mode` field) appropriately and return the label that the submenu item (i.e. what the component represents) should have
+* `get_menu_slug()` _(optional)_ should return the menu slug of the component instance; if not provided, the component slug will be considered the menu slug
