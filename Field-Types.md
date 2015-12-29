@@ -196,7 +196,7 @@ The following property applies to the field type 'media'. This field type is ren
 * **Default:** 'all'
 * _(optional)_
 
-This property specifies the valid file MIME types for the field. You can either specify a single MIME type as a string or multiple inside an array. You're also free to choose whether you want to specify a full MIME type (for example 'image/jpeg') or just the part before the slash (for example 'image'). The latter allows to specify any of the MIME types that have this part before the slash. Of course this works with arrays too.
+This property specifies the valid file MIME types for the field. You can either specify a single MIME type as a string or multiple inside an array. You're also free to choose whether you want to specify a full MIME type (for example 'image/jpeg'), a toplevel MIME type (for example 'image'), a file extension (for example 'jpg') or one of WordPress' internal media types (almost similar to toplevel MIME types, but it is a little more distinguished; look at the source code of [`wp_ext2type()`](https://developer.wordpress.org/reference/functions/wp_ext2type/) for a list of available types). All those ways of limiting allowed files can be used in an array too, you may also combine them if you need (although in most cases you probably don't).
 
 ### Repeatable Properties
 
