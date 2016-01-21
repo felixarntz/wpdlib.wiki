@@ -38,7 +38,7 @@ Holds the scope the component belongs to.
 * **Default:** _empty array_
 * **Access:** _protected_
 
-Holds the component's parent components (in most cases it will be just one), separated by class name.
+Holds the component's parent components (in most cases it will be just one).
 
 ### `$children`
 
