@@ -26,6 +26,7 @@ The field type of the field must be specified as the `type` property of the fiel
 * ['textarea'](#textarea-properties)
 * ['wysiwyg'](#textarea-properties)
 * ['media'](#media-properties)
+* ['map'](#map-properties)
 * ['repeatable'](#repeatable-pxaroperties)
 
 ## Field Properties
@@ -120,9 +121,9 @@ This array should contain the available options, generally in `$value => $label`
 
 There is another special way in which you can use the `options` property: You can get a list of specific WordPress content. If you need to achieve this, the property must contain only one element:
 
-* use `array( 'posts' => $post_type_name )` to get a list of `$post_ID => $post_title` (specify an empty string/array to get posts of any post type)
-* use `array( 'terms' => $taxonomy_name )` to get a list of `$term_ID => $term_name` (specify an empty string/array to get terms of any taxonomy)
-* use `array( 'users' => $user_role )` to get a list of `$user_ID => $user_display_name` (specify an empty string to get users of any role)
+* use `array( 'posts' => $post_type_name )` to get a list of `$post_ID => $post_title` (specify an empty string/array or 'any' to get posts of any post type)
+* use `array( 'terms' => $taxonomy_name )` to get a list of `$term_ID => $term_name` (specify an empty string/array or 'any' to get terms of any taxonomy)
+* use `array( 'users' => $user_role )` to get a list of `$user_ID => $user_display_name` (specify an empty string or 'any' to get users of any role)
 
 While you can use the above array formats on any of the selectable field types, it's recommended to only use them on 'select' on 'multiselect' since those are dropdowns. Content lists can be very long, so they might fill up your entire admin page if you're using 'radio' or 'multibox'.
 
@@ -188,7 +189,15 @@ This value specifies the number of rows the input field should have.
 
 ### Media Properties
 
-The following property applies to the field type 'media'. This field type is rendered using a custom jQuery plugin WP Media Picker which was created specifically to handle the WordPress Media Uploader in custom fields.
+The following properties apply to the field type 'media'. This field type is rendered using a custom jQuery plugin WP Media Picker which was created specifically to handle the WordPress Media Uploader in custom fields.
+
+#### `store`
+
+* **Type:** _string_
+* **Default:** 'id'
+* _(optional)_
+
+This property defines whether the field should store the attachment ID or the attachment url of the attachment selected. Specify either 'id' or 'url' here.
 
 #### `mime_types`
 
@@ -197,6 +206,18 @@ The following property applies to the field type 'media'. This field type is ren
 * _(optional)_
 
 This property specifies the valid file MIME types for the field. You can either specify a single MIME type as a string or multiple inside an array. You're also free to choose whether you want to specify a full MIME type (for example 'image/jpeg'), a toplevel MIME type (for example 'image'), a file extension (for example 'jpg') or one of WordPress' internal media types (almost similar to toplevel MIME types, but it is a little more distinguished; look at the source code of [`wp_ext2type()`](https://developer.wordpress.org/reference/functions/wp_ext2type/) for a list of available types). All those ways of limiting allowed files can be used in an array too, you may also combine them if you need (although in most cases you probably don't).
+
+### Map Properties
+
+The following property applies to the field type 'map'. This field type is rendered using a custom jQuery plugin WP Map Picker which was created specifically to handle map fields with location picker in custom fields.
+
+#### `store`
+
+* **Type:** _string_
+* **Default:** 'address'
+* _(optional)_
+
+This property defines whether the field should store the address or the geo-coordinates (latitude and longitude) of the location selected. Specify either 'address' or 'coords' here. In case you store coordinates, be aware that both latitude and longitude are stored in a single field, separated by a '|'.
 
 ### Repeatable Properties
 
